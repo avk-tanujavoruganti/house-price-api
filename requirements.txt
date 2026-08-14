@@ -1,0 +1,7 @@
+# requirements.txt
+fastapi
+uvicorn
+scikit-learn
+joblib
+numpy
+pydantic
